@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krishan Weerakkodi | Portfolio</title>
+    <meta name="description" content="Personal portfolio of K. D. S. K. Weerakkodi (Krishan) - Software Engineer, Project Manager, and Aspiring Professional.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span>K.D.S.K.</span> Weerakkodi
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-blobs">
+                <div class="blob blob-1"></div>
+                <div class="blob blob-2"></div>
+            </div>
+            <div class="section-container hero-container">
+                <div class="hero-content">
+                    <div class="badge fade-in">Welcome to my space</div>
+                    <h1 class="hero-title fade-in">Hi, I'm <span class="gradient-text">Krishan Weerakkodi</span></h1>
+                    <h2 class="hero-subtitle fade-in">
+                        I am a <span class="typed-text" id="typed-text">Software Engineer</span><span class="cursor">&nbsp;</span>
+                    </h2>
+                    <p class="hero-description fade-in">
+                        A dedicated and community-focused BICT graduate specializing in Software Engineering. I combine strong technical skills with leadership and project management experience to build solutions that matter.
+                    </p>
+                    <div class="hero-cta fade-in">
+                        <a href="#contact" class="btn btn-primary">Get In Touch <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#about" class="btn btn-secondary">Learn More</a>
+                    </div>
+                    <div class="social-links fade-in">
+                        <a href="mailto:krishansavindu923@gmail.com" target="_blank" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="tel:0763288750" title="Call"><i class="fa-solid fa-phone"></i></a>
+                        <a href="https://linkedin.com" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/savindu-krishan" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="hero-right-container fade-in">
+                    <div class="hero-image-container">
+                        <div class="image-wrapper">
+                            <img src="assets/profile.jpg" alt="Krishan Weerakkodi" id="profile-img" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=600'">
+                            <div class="image-accent-border"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="code-terminal-card">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="terminal-filename">krishan.js</span>
+                        </div>
+                        <div class="terminal-content-code">
+                            <span class="code-keyword">const</span> <span class="code-var">developer</span> = {
+                                name: <span class="code-string">"Krishan Weerakkodi"</span>,
+                                role: <span class="code-string">"Software Engineer & PM"</span>,
+                                skills: [<span class="code-string">"Python"</span>, <span class="code-string">"Web Dev"</span>, <span class="code-string">"Git"</span>],
+                                code: () => {
+                                    <span class="code-keyword">return</span> <span class="code-string">"Building tech for community!"</span>;
+                                }
+                            };
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down">
+                <a href="#about">
+                    <span>Scroll Down</span>
+                    <i class="fa-solid fa-chevron-down animated-bounce"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="section-container stats-grid">
+                <div class="stat-card">
+                    <h3 class="stat-number" data-target="2">2+</h3>
+                    <p class="stat-label">Years of Experience</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number" data-target="3">3+</h3>
+                    <p class="stat-label">Completed Certifications</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number" data-target="100">100+</h3>
+                    <p class="stat-label">Students Taught</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-badge">About Me</span>
+                    <h2 class="section-title">My Background & Education</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text-wrapper">
+                        <p class="lead-text">
+                            I am a BICT (Bachelor of Information and Communication Technology) Graduate specializing in Software Engineering from IBA BMI Campus.
+                        </p>
+                        <p class="body-text">
+                            Highly proactive in social service, currently pursuing higher education while actively leading youth and sports clubs in the community. I seek opportunities to apply my leadership, technical skills, and commitment to public welfare in a dynamic professional environment.
+                        </p>
+                        
+                        <div class="personal-details-grid">
+                            <div class="detail-item">
+                                <i class="fa-solid fa-calendar-days text-primary"></i>
+                                <div>
+                                    <strong>Date of Birth</strong>
+                                    <span>January 08, 2001</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fa-solid fa-location-dot text-primary"></i>
+                                <div>
+                                    <strong>Address</strong>
+                                    <span>Sandun Sewana, Polgaharawa, Arawa, Badulla</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fa-solid fa-language text-primary"></i>
+                                <div>
+                                    <strong>Languages</strong>
+                                    <span>Sinhala (Native), English (Conversational)</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fa-solid fa-gamepad text-primary"></i>
+                                <div>
+                                    <strong>Hobbies & Interests</strong>
+                                    <span>Wall Art, Social Service, Community Work</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="education-wrapper">
+                        <h3 class="subsection-title"><i class="fa-solid fa-graduation-cap"></i> Education Timeline</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">Graduated (Awaiting Convocation)</span>
+                                    <h4 class="timeline-title">Bachelor of Information & Communication Technology (BICT)</h4>
+                                    <p class="timeline-subtitle">Specialization in Software Engineering</p>
+                                    <p class="timeline-desc">IBA BMI Campus — Completed courses, projects, and practical training in modern software engineering principles.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">2019</span>
+                                    <h4 class="timeline-title">G.C.E. Advanced Level</h4>
+                                    <p class="timeline-subtitle">Physical Science Stream</p>
+                                    <p class="timeline-desc">Results: Chemistry (C), Physics (S), General English (S).</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">2016</span>
+                                    <h4 class="timeline-title">G.C.E. Ordinary Level</h4>
+                                    <p class="timeline-desc">Results: Passed with 4 A's, 2 B's, and 3 C's.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-badge">Skills</span>
+                    <h2 class="section-title">What I Excel At</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="skills-tabs">
+                    <button class="tab-btn active" onclick="filterSkills('all')">All Skills</button>
+                    <button class="tab-btn" onclick="filterSkills('technical')">Technical</button>
+                    <button class="tab-btn" onclick="filterSkills('soft-skills')">Soft Skills & Leadership</button>
+                </div>
+
+                <div class="skills-grid" id="skills-grid">
+                    <!-- Technical Skills -->
+                    <div class="skill-card technical">
+                        <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3 class="skill-name">Web Design</h3>
+                        <p class="skill-desc">Creating responsive, interactive and beautifully structured layouts using HTML, CSS, and JavaScript.</p>
+                        <div class="skill-level-bar"><div class="skill-level" style="width: 85%"></div></div>
+                    </div>
+                    <div class="skill-card technical">
+                        <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+                        <h3 class="skill-name">Python Programming</h3>
+                        <p class="skill-desc">Building algorithms, automation scripts, and logical programs using Python code.</p>
+                        <div class="skill-level-bar"><div class="skill-level" style="width: 75%"></div></div>
+                    </div>
+                    <div class="skill-card technical">
+                        <div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3 class="skill-name">Software Engineering</h3>
+                        <p class="skill-desc">Understanding Object-Oriented design, software testing, database management, and architecture.</p>
+                        <div class="skill-level-bar"><div class="skill-level" style="width: 80%"></div></div>
+                    </div>
+                    <div class="skill-card technical">
+                        <div class="skill-icon"><i class="fa-regular fa-file-word"></i></div>
+                        <h3 class="skill-name">MS Office Suite</h3>
+                        <p class="skill-desc">Proficient in Word documentation, advanced Excel formulas, and impactful PowerPoint presentations.</p>
+                        <div class="skill-level-bar"><div class="skill-level" style="width: 90%"></div></div>
+                    </div>
+
+                    <!-- Soft Skills -->
+                    <div class="skill-card soft-skills">
+                        <div class="skill-icon"><i class="fa-solid fa-people-group"></i></div>
+                        <h3 class="skill-name">Leadership</h3>
+                        <p class="skill-desc">Proven ability to guide teams and manage projects successfully, serving as a youth club president.</p>
+                        <div class="skill-level-bar"><div class="skill-level" style="width: 95%"></div></div>
+                    </div>
+                    <div class="skill-card soft-skills">
+                        <div class="skill-icon"><i class="fa-solid fa-tasks"></i></div>
+                        <h3 class="skill-name">Project Management</h3>
+                        <p class="skill-desc">Coordinating tasks, tracking deliverables, and ensuring execution on schedule and standard.</p>
+                        <div class="skill-level-bar"><div class="skill-level" style="width: 85%"></div></div>
+                    </div>
+                    <div class="skill-card soft-skills">
+                        <div class="skill-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                        <h3 class="skill-name">Event Organization</h3>
+                        <p class="skill-desc">Planning, setting logistics, and leading multi-stakeholder community events and sports festivals.</p>
+                        <div class="skill-level-bar"><div class="skill-level" style="width: 90%"></div></div>
+                    </div>
+                    <div class="skill-card soft-skills">
+                        <div class="skill-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                        <h3 class="skill-name">Problem Solving</h3>
+                        <p class="skill-desc">Analytical approach to resolving technical program bugs and address team conflicts resourcefully.</p>
+                        <div class="skill-level-bar"><div class="skill-level" style="width: 80%"></div></div>
+                    </div>
+                </div>
+
+                <div class="certifications-block">
+                    <h3 class="subsection-title text-center"><i class="fa-solid fa-certificate"></i> Verified Certifications</h3>
+                    <div class="cert-grid">
+                        <div class="cert-card">
+                            <div class="cert-badge"><i class="fa-solid fa-award"></i></div>
+                            <div class="cert-info">
+                                <h4>Web Design for Beginners</h4>
+                                <p class="cert-issuer">University of Moratuwa</p>
+                            </div>
+                        </div>
+                        <div class="cert-card">
+                            <div class="cert-badge"><i class="fa-solid fa-award"></i></div>
+                            <div class="cert-info">
+                                <h4>Python Certificate</h4>
+                                <p class="cert-issuer">University of Moratuwa</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-badge">Experience</span>
+                    <h2 class="section-title">My Professional Journey & Leadership</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="exp-tabs">
+                    <button class="exp-tab-btn active" data-tab="work-exp">Work Experience</button>
+                    <button class="exp-tab-btn" data-tab="leadership">Leadership & Social Work</button>
+                </div>
+
+                <!-- Work Experience Tab Content -->
+                <div id="work-exp" class="exp-tab-content active">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"><i class="fa-solid fa-briefcase"></i></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2 Years</span>
+                                <h4 class="timeline-title">Project Manager</h4>
+                                <p class="timeline-subtitle text-primary">LankaTech Innovations Pvt Ltd.</p>
+                                <p class="timeline-desc">Led small-to-medium development projects. Handled client communications, task allocation, sprint planning, and delivered projects aligned with software development life cycle (SDLC) models.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"><i class="fa-solid fa-briefcase"></i></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2023 - 2025</span>
+                                <h4 class="timeline-title">Mathematics Tutor (Primary)</h4>
+                                <p class="timeline-subtitle text-primary">Self-Employed / Private Tutor</p>
+                                <p class="timeline-desc">Conducted tuition classes focusing on foundational mathematics skills, conceptual learning, and academic performance boost for school children.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"><i class="fa-solid fa-briefcase"></i></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2024 (3 Months)</span>
+                                <h4 class="timeline-title">Quality Controller (QC)</h4>
+                                <p class="timeline-subtitle text-primary">Martens Knitwear (Pvt) Ltd - Meegahakiula, Badulla</p>
+                                <p class="timeline-desc">Inspected and ensured product quality standards in the packing department. Conducted quality audits and maintained compliance documents.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Leadership Tab Content -->
+                <div id="leadership" class="exp-tab-content">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"><i class="fa-solid fa-users-gear"></i></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2025 - Present</span>
+                                <h4 class="timeline-title">President</h4>
+                                <p class="timeline-subtitle text-primary">Dhelena Tharu Youth Club</p>
+                                <p class="timeline-desc">Oversee club administration, run monthly assemblies, and manage community outreach drives, directly coordinating with regional officers.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"><i class="fa-solid fa-volleyball"></i></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2024 - Present</span>
+                                <h4 class="timeline-title">Program Organizer</h4>
+                                <p class="timeline-subtitle text-primary">Sinha Sports Club</p>
+                                <p class="timeline-desc">Plan and manage regional athletic meets and sports events. Coordinate sponsorship, volunteer staffing, and logistics.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"><i class="fa-solid fa-user-shield"></i></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2012 - 2016</span>
+                                <h4 class="timeline-title">School Prefect</h4>
+                                <p class="timeline-subtitle text-primary">School Board</p>
+                                <p class="timeline-desc">Maintained school discipline, coordinated assemblies, and organized annual school events under teacher guidance.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"><i class="fa-solid fa-handshake-angle"></i></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">Ongoing</span>
+                                <h4 class="timeline-title">Community Involvement</h4>
+                                <p class="timeline-desc">Serve as a leading figure in organizing village public infrastructure works. Coordinate and participate actively in local religious events and charity works.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- References Block -->
+                <div class="references-block">
+                    <h3 class="subsection-title text-center"><i class="fa-solid fa-user-check"></i> Professional References</h3>
+                    <div class="ref-grid">
+                        <div class="ref-card">
+                            <div class="ref-header">
+                                <div class="ref-icon"><i class="fa-solid fa-quote-left"></i></div>
+                                <div>
+                                    <h4>P.W Nimantha Perera</h4>
+                                    <p class="ref-title">Director</p>
+                                    <p class="ref-company">LankaTech Innovations Pvt Ltd.</p>
+                                </div>
+                            </div>
+                            <div class="ref-details">
+                                <p><i class="fa-solid fa-phone"></i> 076 293 8664</p>
+                                <p><i class="fa-solid fa-envelope"></i> nimantha@lankatechinnovations.com</p>
+                            </div>
+                        </div>
+                        <div class="ref-card">
+                            <div class="ref-header">
+                                <div class="ref-icon"><i class="fa-solid fa-quote-left"></i></div>
+                                <div>
+                                    <h4>I.A.I Sanjana Ranaweera</h4>
+                                    <p class="ref-title">Software Engineer</p>
+                                    <p class="ref-company">LankaTech Innovations Pvt Ltd.</p>
+                                </div>
+                            </div>
+                            <div class="ref-details">
+                                <p><i class="fa-solid fa-phone"></i> +94 77 069 5919</p>
+                                <p><i class="fa-solid fa-envelope"></i> sanjanaimesh@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-badge">Contact</span>
+                    <h2 class="section-title">Let's Connect</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="contact-wrapper">
+                    <div class="contact-info-panel">
+                        <h3>Get In Touch</h3>
+                        <p class="contact-info-intro">Feel free to reach out for project management roles, software engineering collaborations, or volunteer opportunities. I'd love to chat!</p>
+                        
+                        <div class="contact-links-list">
+                            <a href="tel:0763288750" class="contact-link-item">
+                                <div class="contact-icon-box"><i class="fa-solid fa-phone"></i></div>
+                                <div class="contact-info-text">
+                                    <span class="label">Phone</span>
+                                    <span class="value">076 328 8750</span>
+                                </div>
+                            </a>
+                            <a href="mailto:krishansavindu923@gmail.com" class="contact-link-item">
+                                <div class="contact-icon-box"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="contact-info-text">
+                                    <span class="label">Email</span>
+                                    <span class="value">krishansavindu923@gmail.com</span>
+                                </div>
+                            </a>
+                            <div class="contact-link-item">
+                                <div class="contact-icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="contact-info-text">
+                                    <span class="label">Location</span>
+                                    <span class="value">Sandun Sewana, Polgaharawa, Arawa, Badulla, Sri Lanka</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-panel">
+                        <form id="contact-form" onsubmit="handleContactSubmit(event)">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="text" id="contact-name" required placeholder=" ">
+                                    <label for="contact-name">Your Name</label>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" id="contact-email" required placeholder=" ">
+                                    <label for="contact-email">Your Email</label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="contact-subject" required placeholder=" ">
+                                <label for="contact-subject">Subject</label>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="contact-message" rows="5" required placeholder=" "></textarea>
+                                <label for="contact-message">Message</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2><span>K.D.S.K.</span> Weerakkodi</h2>
+                <p>BICT Specialization in Software Engineering | Project Manager</p>
+            </div>
+            <div class="footer-socials">
+                <a href="mailto:krishansavindu923@gmail.com" target="_blank"><i class="fa-solid fa-envelope"></i></a>
+                <a href="tel:0763288750"><i class="fa-solid fa-phone"></i></a>
+                <a href="https://linkedin.com" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/savindu-krishan" target="_blank"><i class="fa-brands fa-github"></i></a>
+            </div>
+            <div class="footer-divider"></div>
+            <p class="copyright">&copy; 2026 K. D. S. K. Weerakkodi. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#hero" class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
